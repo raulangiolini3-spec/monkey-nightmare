@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>MONKEY NIGHTMARE VR</title>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <style>
+        body { margin: 0; overflow: hidden; background: black; }
+        #overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: red;
+            background: black;
+            z-index: 10;
+        }
+        button {
+            padding: 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        #death-screen {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            background: darkred;
+            color: white;
+            font-size: 40px;
+            z-index: 20;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="overlay">
+    <h1>MONKEY NIGHTMARE VR</h1>
+    <button id="start-btn">START</button>
+</div>
+
+<div id="death-screen">CAUGHT</div>
+
+<script type="module" src="./GameEngine.js"></script>
+
+</body>
+</html>
